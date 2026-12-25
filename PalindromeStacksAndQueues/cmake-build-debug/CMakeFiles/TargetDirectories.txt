@@ -1,0 +1,3 @@
+C:/Users/lolmi/CLionProjects/PalindromeStacksAndQueues/cmake-build-debug/CMakeFiles/PalindromeStacksAndQueues.dir
+C:/Users/lolmi/CLionProjects/PalindromeStacksAndQueues/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/lolmi/CLionProjects/PalindromeStacksAndQueues/cmake-build-debug/CMakeFiles/rebuild_cache.dir

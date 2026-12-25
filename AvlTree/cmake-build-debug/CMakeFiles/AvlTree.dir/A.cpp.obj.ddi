@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles\\AvlTree.dir\\A.cpp.obj",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

@@ -1,0 +1,11 @@
+# ninja log v6
+22	1430	7658674115850974	CMakeFiles/AvlTree.dir/main.cpp.obj.ddi	27fd2762b25fae43
+2688	2974	7658674142513437	CMakeFiles/AvlTree.dir/CXX.dd	b3e063d908e0ebb1
+1431	2688	7658674129934725	CMakeFiles/AvlTree.dir/A.cpp.obj.ddi	49275b5aed4d3f72
+7849	9464	7658674194116981	AvlTree.exe	4dc9b0d22b4292d9
+2992	5944	7658674145551771	CMakeFiles/AvlTree.dir/main.cpp.obj	532211ca71ad9444
+2688	2974	7658674142513437	C:/Users/lolmi/CLionProjects/AvlTree/cmake-build-debug/CMakeFiles/AvlTree.dir/CXXModules.json	b3e063d908e0ebb1
+2688	2974	7658674142513437	CMakeFiles/AvlTree.dir/main.cpp.obj.modmap	b3e063d908e0ebb1
+89	3929	7670452081379556	build.ninja	c8c8144f5eaacae6
+2688	2974	7658674142513437	CMakeFiles/AvlTree.dir/A.cpp.obj.modmap	b3e063d908e0ebb1
+5945	7849	7658674175077237	CMakeFiles/AvlTree.dir/A.cpp.obj	64842c9a86ef900e

@@ -1,0 +1,6 @@
+# ninja log v6
+188	1487	7526339559127885	build.ninja	a8de2f62ec9c3edf
+4	2570	7526340288654309	CMakeFiles/PalindromeStacksAndQueues.dir/main.cpp.obj	d42b4643acce0787
+2574	3257	7526340314357919	CMakeFiles/PalindromeStacksAndQueues.dir/LinkedList.cpp.obj	a08310db995f24c6
+3257	3872	7526340321185306	CMakeFiles/PalindromeStacksAndQueues.dir/Stack.cpp.obj	d78ef169acfcd3ca
+3873	4837	7526340327337884	PalindromeStacksAndQueues.exe	2efa45bae11957ae

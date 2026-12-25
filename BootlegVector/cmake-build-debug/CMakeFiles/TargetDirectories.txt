@@ -1,0 +1,3 @@
+C:/Users/lolmi/CLionProjects/BootlegVector/cmake-build-debug/CMakeFiles/BootlegVector.dir
+C:/Users/lolmi/CLionProjects/BootlegVector/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/lolmi/CLionProjects/BootlegVector/cmake-build-debug/CMakeFiles/rebuild_cache.dir

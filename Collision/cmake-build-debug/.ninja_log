@@ -1,0 +1,11 @@
+# ninja log v6
+94	11525	7626431496789319	CMakeFiles/sfml_template.dir/main.cpp.obj	a2de8d6ef7c024e7
+11537	13013	7626431611211086	CMakeFiles/sfml_template.dir/Paddle.cpp.obj	3762a0f1aeb73996
+1293	2918	7518847529460684	sfml_template.exe	f67be1c5b5f07afc
+9	557	7626432069959858	build.ninja	98c7a05818bd8fe0
+13013	14229	7626431625970213	CMakeFiles/sfml_template.dir/Ball.cpp.obj	de2378b141b9c35
+14229	15822	7626431638125121	CMakeFiles/sfml_template.dir/Collision.cpp.obj	5023699202f45adb
+56	12286	7626432101119526	CMakeFiles/sfml_template.dir/main.cpp.obj	ecc1f18da9d86ba7
+12292	15205	7626432223458079	CMakeFiles/sfml_template.dir/Paddle.cpp.obj	d112686b7df84a7
+15206	18436	7626432252589416	CMakeFiles/sfml_template.dir/Ball.cpp.obj	a37fb28f4b88447a
+18436	20929	7626432284883722	CMakeFiles/sfml_template.dir/Collision.cpp.obj	457c8de378fdf7fc

@@ -1,0 +1,11 @@
+# ninja log v6
+42	1092	7541960466183797	CMakeFiles/sfml_template.dir/main.cpp.obj	251be25b07e29a2d
+3393	4356	7541960499683755	CMakeFiles/sfml_template.dir/ConcentrationView.cpp.obj	ff0cf0e2f1b17bb3
+5263	6814	7541960518386367	sfml_template.exe	2d7b270fc23f66a7
+5802	6828	7541952556384920	CMakeFiles/sfml_template.dir/CardView.cpp.obj	9b2e0da6bfeefb85
+2075	3393	7541960486503702	CMakeFiles/sfml_template.dir/Grid.cpp.obj	a3ff7604d9e0723d
+61	761	7542820107771719	build.ninja	7f480b9d5556fa62
+4356	5262	7541960509321482	CMakeFiles/sfml_template.dir/Controller.cpp.obj	220d1707ddce409c
+1093	2075	7541960476679722	CMakeFiles/sfml_template.dir/Card.cpp.obj	27691ed14bffbb98
+15	3100	7542826909386998	CMakeFiles/sfml_template.dir/Controller.cpp.obj	220d1707ddce409c
+3107	5912	7542826940301048	sfml_template.exe	2d7b270fc23f66a7

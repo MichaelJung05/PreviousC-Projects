@@ -1,0 +1,5 @@
+# ninja log v6
+870	1137	7531652820314517	Fibonacci.exe	7e93e4914d07e14c
+36	865	7531652811969154	CMakeFiles/Fibonacci.dir/main.cpp.obj	32dfb4f66915f248
+31	1003	7531654723258941	build.ninja	dbf172071e7b6b69
+49	375	7531640259320364	CMakeFiles/Fibonacci.dir/Timer.cpp.obj	383294e70aa9c54f
